@@ -1,0 +1,6 @@
+{
+  "name": "ColoriAnimaux",
+  "description": "Application de coloriage et de sons d'animaux tout public, simple et apaisante, avec remplissage tactile, pinceau libre et galerie locale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

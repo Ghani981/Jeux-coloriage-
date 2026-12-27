@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">ColoriAnimaux</string>
+    <string name="app_subtitle">Coloriage &amp; sons d\'animaux</string>
+    <string name="welcome_greeting">سلام صوفيا</string>
+    <string name="cd_replay_welcome">Écouter le message de bienvenue</string>
+    <string name="nav_gallery">Atelier</string>
+    <string name="nav_sounds">Sons</string>
+    <string name="nav_artworks">Mes œuvres</string>
+
+    <string name="hero_badge">Détente &amp; créativité</string>
+    <string name="hero_title">Coloriez &amp; écoutez</string>
+    <string name="hero_description">Touchez une zone ou peignez librement pour donner vie aux animaux et à leurs sons.</string>
+
+    <string name="filter_all">Tous</string>
+    <string name="filter_farm">Ferme</string>
+    <string name="filter_forest">Forêt</string>
+    <string name="filter_savanna">Savane</string>
+    <string name="filter_water">Eau</string>
+
+    <string name="sound_mode_both">Sons + Voix</string>
+    <string name="sound_mode_sfx">Sons seuls</string>
+    <string name="sound_mode_voice">Voix seule</string>
+    <string name="sound_muted">Son coupé</string>
+    <string name="sound_on">Son activé</string>
+    <string name="action_play_sound">Écouter le son</string>
+    <string name="action_surprise_sound">Son surprise</string>
+    <string name="sounds_title">Boîte à sons</string>
+    <string name="sounds_subtitle">Touchez une carte pour écouter le cri de chaque animal</string>
+
+    <string name="mode_fill">Pot</string>
+    <string name="mode_brush">Pinceau</string>
+    <string name="brush_small">Fin</string>
+    <string name="brush_medium">Moyen</string>
+    <string name="brush_large">Gros</string>
+    <string name="color_rainbow">Magique</string>
+    <string name="color_eraser">Gomme</string>
+
+    <string name="action_back">Retour</string>
+    <string name="action_undo">Annuler</string>
+    <string name="action_reset">Effacer</string>
+    <string name="action_share">Partager</string>
+    <string name="action_complete">Terminer</string>
+    <string name="action_next_animal">Animal suivant</string>
+    <string name="action_continue_painting">Continuer</string>
+    <string name="action_start_coloring">Commencer à colorier</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_confirm_reset">Tout effacer</string>
+
+    <string name="reset_dialog_title">Recommencer ce dessin ?</string>
+    <string name="reset_dialog_message">Toutes les couleurs et touches de pinceau sur %1$s seront effacées.</string>
+
+    <string name="celebration_title">Magnifique création !</string>
+    <string name="celebration_subtitle">Votre %1$s est plein de couleurs.</string>
+    <string name="status_completed">Terminé</string>
+    <string name="status_in_progress">En cours</string>
+    <string name="progress_label">%1$d / %2$d coloriés</string>
+    <string name="zones_label">%1$d/%2$d zones</string>
+
+    <string name="gallery_title">Mes œuvres</string>
+    <string name="gallery_subtitle">Retrouvez et partagez vos coloriages enregistrés</string>
+    <string name="gallery_empty_title">Votre galerie est prête</string>
+    <string name="gallery_empty_message">Choisissez un animal dans l\'atelier et ajoutez vos premières couleurs pour le voir apparaître ici.</string>
+
+    <string name="share_chooser_title">Partager mon coloriage</string>
+    <string name="share_text">Voici mon coloriage de %1$s créé avec ColoriAnimaux !</string>
+    <string name="share_error">Impossible de partager cette image pour le moment.</string>
+    <string name="sound_hint_tap">Touchez pour écouter</string>
+    <string name="cd_hero_banner">Illustration d\'un atelier de coloriage avec des animaux et des notes de musique</string>
+    <string name="cd_empty_gallery">Chevalet de peinture avec un oiseau dessiné au crayon</string>
+    <string name="cd_animal_preview">Aperçu du coloriage de %1$s</string>
+</resources>
